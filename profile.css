@@ -1,0 +1,65 @@
+body{
+    background-color: #162127;
+}
+.one{
+    width: 400px; 
+    height: 30px;
+    position: absolute;
+    top: 30%;
+    left: 35%;
+    margin: 0;
+    border-radius: 10px;
+     background-color: #162127;
+      border-color: antiquewhite;
+}
+.two{
+    width: 400px; 
+    height: 30px;
+    position: absolute;
+    top: 37%;
+    left: 35%;
+    margin: 0;
+    border-radius: 10px;
+     background-color: #162127;
+     border-color: antiquewhite;
+}
+.three{
+    width: 400px; 
+    height: 30px;
+    position: absolute;
+    top: 44%;
+    left: 35%;
+    margin: 0;
+    border-radius: 10px;
+    color: cornsilk;
+    background-color: royalblue;
+}
+h3{
+    width: 500px; 
+    height: 50px;
+    position: absolute;
+    top: 51%;
+    left: 43%;
+    margin: 0;
+}
+.three ,h3:hover{
+    cursor: pointer;
+}
+.four{
+    width: 400px; 
+    height: 30px;
+    position: absolute;
+    top: 70%;
+    left: 35%;
+    margin: 0;
+    border-radius: 10px;
+     background-color: #162127;
+      border-color: royalblue;
+      color: royalblue;
+
+}
+.four:hover{
+    cursor: pointer;
+    border-color: cornsilk;
+    color: cornsilk;
+}
